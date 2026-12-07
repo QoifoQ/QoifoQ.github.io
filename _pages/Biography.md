@@ -13,7 +13,7 @@ redirect_from:
 - - -
 ## Education
 - **Ph.D.** in Statistics, Department of Statistics, **The Chinese University of Hong Kong (CUHK)**
-  - Supervisor: Prof. Xinyuan Song (Chairman of Dept. STAT); 
+  - Supervisor: Prof. Xinyuan Song (Dept. STAT); 
   Co-supervisor: Prof. Qingliang Fan (Dept. ECON)
   - Period: Aug 1, 2019 - Jul 30, 2023 
 - Doctoral Visiting Researcher, Department of Statistics, **University of Oxford**
