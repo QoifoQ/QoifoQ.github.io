@@ -1,18 +1,20 @@
 ---
 permalink: /
 title: ""
-excerpt: "About me"
+excerpt: "Yiqi Lin — Quantitative Researcher at Qube Research & Technologies (QRT) and Ph.D. in Statistics from CUHK."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
+{% include base_path %}
+
 # About me
 
-My name is Yiqi Lin (林亦麒), and I obtained my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk). My research is supervised by [Chair/Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) in the Department of Statistics, and co-supervised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) in the Department of Economics. Previously, I was a Doctoral Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with the renowned economist and statistician [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference using instrumental variables.
+My name is Yiqi Lin (林亦麒), and I obtained my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk). My doctoral research was supervised by [Chair/Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) in the Department of Statistics, and co-supervised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) in the Department of Economics. Previously, I was a Doctoral Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with the renowned economist and statistician [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference using instrumental variables.
 
-Currently, I am a Quantitative Researcher at Qube Research and Technologies (QubeRT), focusing on mid/low-frequency global equity strategies.
+Currently, I am a Quantitative Researcher at Qube Research & Technologies (QRT), focusing on mid/low-frequency global equity strategies.
 
 My main research interests encompass High-Dimensional Statistics, Causal Inference, Machine Learning, and Bayesian Statistics. I aim to develop statistical methods that have *reliable theoretical support, good empirical performance, and efficient practical algorithms* for real-world problems.
 
@@ -21,10 +23,10 @@ My main research interests encompass High-Dimensional Statistics, Causal Inferen
 
 <!--# My thesis defense slides-->
 
-<!--Here is the thesis defense slides covering main researches in my Ph.D. study. [[slide](https://qoifoq.github.io/linyiqi.github.io/_pages/talk/Thesis_Slides.pdf)]-->
+<!--Here is the thesis defense slides covering main researches in my Ph.D. study. [[slide]({{ base_path }}/_pages/talk/Thesis_Slides.pdf)]-->
 
-# News 
-* My research paper **On the instrumental variable estimation with many weak and invalid instruments** was accepted in JRSSB.
+## News 
+* My research paper [**On the instrumental variable estimation with many weak and invalid instruments**](https://doi.org/10.1093/jrsssb/qkae025) was accepted in JRSSB.
 * I was honored to receive the **Research Achievement Award** from the Department of Statistics at CUHK.
 
 <!--## Research Interests:-->
@@ -39,9 +41,8 @@ My main research interests encompass High-Dimensional Statistics, Causal Inferen
 
 ## Contact Info
 
-    📧 Email: YiqiLIN@link.cuhk.edu.hk
-
-    🏢 Office:  25 Floor, Central Tower,28 Queen's Road central, Hong Kong
+- 📧 **Email**: [YiqiLIN@link.cuhk.edu.hk](mailto:YiqiLIN@link.cuhk.edu.hk)
+- 🏢 **Office**: 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong
 
 
 
