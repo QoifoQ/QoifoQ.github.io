@@ -7,11 +7,9 @@ redirect_from:
 ---
 - - -
 ## Work Experience
-- **Qube Research & Technologies (QRT)**, Hong Kong
-  - **Quantitative Researcher** (Jan 2026 – Present)
-  - **Quantitative Research Analyst** (Feb 2024 – Dec 2025)
-  - **Quantitative Research Intern** (Jul 2023 – Jan 2024)
-  - End-to-end systematic quantitative strategy development across multiple asset classes (trading horizons from intraday to 20 days), including large-scale cross-sectional data analysis across high- (price/volume), mid- (alternative), and low-frequency (fundamental) datasets, feature engineering, signal construction, backtesting, live performance monitoring and attribution, and mentoring junior team members.
+- **Quantitative Researcher**, **Qube Research & Technologies (QRT)**, Hong Kong
+  - Period: Jul 2023 – Present
+  - Focus: Systematic quantitative strategy research and development across multiple asset classes, including large-scale cross-sectional data analysis, feature engineering, signal construction, backtesting, live performance monitoring and attribution, and mentoring junior team members.
 
 - - -
 ## Education
