@@ -10,10 +10,10 @@ locale                   : "en-HK"
 title                    : "Yiqi Lin"
 title_separator          : "-"
 name                     : &name "Yiqi Lin"
-description              : &description "Ph.D. in Statistics"
-url                      : https://qoifoq.github.io/linyiqi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Yiqi Lin — Quantitative Researcher at Qube Research & Technologies (QRT) and Ph.D. in Statistics from CUHK."
+url                      : https://qoifoq.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "QoifoQ/linyiqi.github.io"
+repository               : "QoifoQ/QoifoQ.github.io"
 teaser                   : # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -62,29 +62,31 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : # profile.png # Open Graph/Twitter default site image
+og_image                 : "Photo.png" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Yiqi Lin"
+  links:
+    - "https://www.linkedin.com/in/yiqilin-g28/"
+    - "https://github.com/QoifoQ"
 
 
 # Analytics
 analytics:
-  provider               : "goatcounter" # false (default), "google", "google-universal", "custom", "goatcounter"
+  provider               : false # false (default), "google", "google-universal", "custom", "goatcounter"
   google:
     tracking_id          : 
   goatcounter:
-    code		 : jayrobwilliams
+    code                 :
 
 
 # Site Author
 author:
   name             : "Yiqi Lin"
   avatar           : "Photo.png"
-  bio              : "Ph.D. in Statistics@CUHK \ Quantitative Researcher@QRT"
+  bio              : "Ph.D. in Statistics @ CUHK<br>Quantitative Researcher @ QRT"
   location         : "Hong Kong SAR"
   employer         :
   pubmed           :
@@ -106,7 +108,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : yiqilin-g28/
+  linkedin         : yiqilin-g28
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
