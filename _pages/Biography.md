@@ -16,8 +16,8 @@ redirect_from:
     <div class="bio-title">Quantitative Researcher</div>
     <span class="date-pill">Jul 2023 – Present</span>
   </div>
-  <div class="bio-org">Qube Research &amp; Technologies (QRT) · Hong Kong</div>
-  <div class="bio-meta">Systematic quantitative strategy research and development across multiple asset classes, including large-scale cross-sectional data analysis, feature engineering, signal construction, backtesting, live performance monitoring and attribution, and mentoring junior team members.</div>
+  <div class="bio-org"><a href="https://www.qube-rt.com/">Qube Research &amp; Technologies (QRT)</a> · Hong Kong</div>
+  <div class="bio-meta"><strong>Systematic quantitative strategy research and development</strong> across <strong>multiple asset classes</strong>, including <strong>large-scale cross-sectional data analysis</strong>, feature engineering, <strong>signal construction</strong>, backtesting, <strong>live performance monitoring and attribution</strong>, and <strong>mentoring junior team members and interns</strong>.</div>
 </div>
 
 ## <i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Education
@@ -30,9 +30,6 @@ redirect_from:
     </div>
     <div class="bio-org">Department of Statistics, <strong>The Chinese University of Hong Kong (CUHK)</strong></div>
     <div class="bio-meta">Supervisors: Prof. Xinyuan Song (Dept. STAT) &amp; Prof. Qingliang Fan (Dept. ECON)</div>
-    <div class="pub-links">
-      <a class="pub-btn" href="{{ base_path }}/_pages/talk/Thesis_Slides.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Thesis Slides</a>
-    </div>
   </div>
 
   <div class="bio-item">

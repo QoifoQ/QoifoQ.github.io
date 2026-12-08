@@ -14,7 +14,7 @@ redirect_from:
 
 My name is Yiqi Lin (林亦麒), and I obtained my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk). My doctoral research was supervised by [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) in the Department of Statistics, and co-supervised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) in the Department of Economics. Previously, I was a Doctoral Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with the renowned economist and statistician [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference using instrumental variables.
 
-Currently, I am a Quantitative Researcher at Qube Research & Technologies (QRT) in Hong Kong, focusing on systematic quantitative strategies across multiple asset classes and trading horizons from intraday to mid/low frequency.
+Currently, I am a Quantitative Researcher at [Qube Research & Technologies (QRT)](https://www.qube-rt.com/) in Hong Kong, focusing on systematic quantitative strategies across multiple asset classes and trading horizons from intraday to mid/low frequency.
 
 ## <i class="fas fa-compass section-icon" aria-hidden="true"></i> Research Interests
 
@@ -30,8 +30,8 @@ I aim to develop statistical methods that have *reliable theoretical support, go
 ## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 
 <ul class="news-list">
-  <li><span class="news-badge">2026</span> Our paper <a href="{{ base_path }}/_pages/paper/GAHMN_AAAI26.pdf"><strong>GAHMN: A Generative Approach for High-Dimensional Mediation Analysis</strong></a> was accepted for an <strong>Oral</strong> presentation at <em>AAAI-26</em> (<a href="https://doi.org/10.1609/aaai.v40i33.40052">Journal</a>).</li>
-  <li><span class="news-badge">Sep 2024</span> My research paper <a href="https://doi.org/10.1093/jrsssb/qkae025"><strong>On the instrumental variable estimation with many weak and invalid instruments</strong></a> was published in <em>JRSSB</em>.</li>
+  <li class="news-item--featured"><span class="news-badge">Sep 2024</span> My research paper <a href="{{ base_path }}/_pages/paper/WIT_JRSSB.pdf"><strong>On the instrumental variable estimation with many weak and invalid instruments</strong></a> was published in <a class="venue-badge" href="https://doi.org/10.1093/jrsssb/qkae025"><i class="fas fa-star" aria-hidden="true"></i> JRSSB</a>.</li>
+  <li><span class="news-badge">2026</span> Our paper <a href="{{ base_path }}/_pages/paper/GAHMN_AAAI26.pdf"><strong>GAHMN: A Generative Approach for High-Dimensional Mediation Analysis</strong></a> was accepted for an <strong>Oral</strong> presentation at <a class="venue-badge" href="https://doi.org/10.1609/aaai.v40i33.40052">AAAI-26 Oral</a>.</li>
   <li><span class="news-badge">Aug 2022</span> I was honored to receive the <strong>Research Achievement Award</strong> from the Department of Statistics at CUHK.</li>
 </ul>
 
