@@ -12,9 +12,9 @@ redirect_from:
 
 # <i class="fas fa-user section-icon" aria-hidden="true"></i> About me
 
-My name is Yiqi Lin (林亦麒), and I obtained my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk). My doctoral research was supervised by [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) in the Department of Statistics, and co-supervised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) in the Department of Economics. Previously, I was a Doctoral Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with the renowned economist and statistician [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference using instrumental variables.
+I am Yiqi Lin (林亦麒), a Quantitative Researcher at [Qube Research & Technologies (QRT)](https://www.qube-rt.com/) in Hong Kong, where I focus on systematic quantitative strategies across multiple asset classes and trading horizons from intraday to mid/low frequency.
 
-Currently, I am a Quantitative Researcher at [Qube Research & Technologies (QRT)](https://www.qube-rt.com/) in Hong Kong, focusing on systematic quantitative strategies across multiple asset classes and trading horizons from intraday to mid/low frequency.
+Prior to joining QRT, I earned my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) from [The Chinese University of Hong Kong](https://www.cuhk.edu.hk), advised by [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) (Department of Statistics) and co-advised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) (Department of Economics). During my doctoral studies, I was also a Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference with instrumental variables.
 
 ## <i class="fas fa-compass section-icon" aria-hidden="true"></i> Research Interests
 
@@ -22,10 +22,12 @@ Currently, I am a Quantitative Researcher at [Qube Research & Technologies (QRT)
   <span class="interest-tag"><i class="fas fa-layer-group" aria-hidden="true"></i> High-Dimensional Statistics</span>
   <span class="interest-tag"><i class="fas fa-project-diagram" aria-hidden="true"></i> Causal Inference</span>
   <span class="interest-tag"><i class="fas fa-brain" aria-hidden="true"></i> Machine Learning</span>
+  <span class="interest-tag"><i class="fas fa-microchip" aria-hidden="true"></i> Deep Learning</span>
+  <span class="interest-tag"><i class="fas fa-sliders-h" aria-hidden="true"></i> Optimization</span>
   <span class="interest-tag"><i class="fas fa-chart-line" aria-hidden="true"></i> Bayesian Statistics</span>
 </div>
 
-I aim to develop statistical methods that have *reliable theoretical support, good empirical performance, and efficient practical algorithms* for real-world problems.
+Broadly, I aim to develop principled statistical and machine learning methods—grounded in *reliable theoretical guarantees, strong empirical performance, and efficient practical algorithms*—and to understand and build diverse predictive models for multi-asset-class return prediction in real-world financial markets.
 
 ## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 
