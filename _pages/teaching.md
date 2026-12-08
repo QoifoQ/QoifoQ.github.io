@@ -1,6 +1,7 @@
 ---
 permalink: /teaching/
 title: "Teaching"
+description: "Teaching experience of Yiqi Lin at The Chinese University of Hong Kong (CUHK) and Southern University of Science and Technology (SUSTech)."
 ---
 
 <div class="teaching-note">
@@ -12,7 +13,7 @@ title: "Teaching"
 
 - <span class="course-code">STAT 1012</span> Tutor for <strong>Statistics for Life Science</strong> <span class="date-pill">Fall 2019 – Spring 2022</span>
 - <span class="course-code">STAT 5101</span> Tutor for <strong>Foundation of Data Science</strong> (MSc Course) <span class="date-pill">Fall 2021</span>
-- <span class="course-code">STAT 6108</span> Tutor for <strong>Official Statistics and Structural Equation Modelling</strong> (MSc Course; Structural Equation Modeling part) <span class="date-pill">Spring 2023</span>
+- <span class="course-code">STAT 6108</span> Tutor for <strong>Official Statistics and Structural Equation Modeling</strong> (MSc Course; Structural Equation Modeling part) <span class="date-pill">Spring 2023</span>
 
 ## <i class="fas fa-university section-icon" aria-hidden="true"></i> Southern University of Science and Technology
 

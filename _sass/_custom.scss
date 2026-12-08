@@ -45,17 +45,32 @@
 
 .page__content {
   color: #2c3338;
-  line-height: 1.72;
+  line-height: 1.7;
 
-  h1, h2 {
+  h1 {
+    font-size: 1.45em;
     color: #1f2937;
-    margin-top: 1.6em;
+    margin-top: 1.4em;
+  }
+
+  h2 {
+    font-size: 1.16em;
+    color: #1f2937;
+    margin-top: 1.45em;
+    padding-bottom: 0.42em;
   }
 
   h1:first-child,
   h2:first-child {
     margin-top: 0;
   }
+}
+
+.masthead__menu-item.is-active a {
+  color: $info-color !important;
+  font-weight: 600;
+  border-bottom: 2px solid $info-color;
+  padding-bottom: 2px;
 }
 
 .author__avatar img {
@@ -362,4 +377,241 @@
     display: block;
     margin: 0 auto;
   }
+}
+
+.home-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 1.4em;
+  align-items: start;
+  margin-top: 1.4em;
+
+  h2 {
+    margin-top: 0 !important;
+  }
+
+  .contact-card,
+  .visitor-map-card {
+    max-width: none;
+    margin: 0.7em 0 0;
+  }
+
+  @media (max-width: 720px) {
+    grid-template-columns: 1fr;
+    gap: 1.2em;
+  }
+}
+
+/* ==========================================================================
+   BIOGRAPHY TIMELINE & CARDS
+   ========================================================================== */
+
+.bio-card {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-left: 3px solid $info-color;
+  border-radius: 6px;
+  padding: 0.9em 1.15em;
+  margin: 0.75em 0 1.2em;
+}
+
+.bio-timeline {
+  position: relative;
+  border-left: 2px solid #e5e7eb;
+  padding-left: 1.25em;
+  margin: 0.8em 0 1.2em;
+}
+
+.bio-item {
+  position: relative;
+  padding-bottom: 1em;
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -1.6em;
+    top: 0.42em;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: $info-color;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #e5e7eb;
+  }
+}
+
+.bio-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.3em 0.8em;
+}
+
+.bio-title {
+  font-size: 0.96em;
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.45;
+}
+
+.bio-org {
+  font-size: 0.9em;
+  color: #374151;
+  margin-top: 0.12em;
+}
+
+.bio-meta {
+  font-size: 0.87em;
+  color: #525c65;
+  line-height: 1.6;
+  margin-top: 0.3em;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9em;
+  margin: 0.75em 0 1.2em;
+
+  @media (max-width: 680px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.award-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.85em 1em;
+}
+
+.award-card-title {
+  font-size: 0.92em;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.55em;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.award-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.award-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5em;
+  padding: 0.28em 0;
+  font-size: 0.87em;
+  line-height: 1.45;
+  color: #374151;
+}
+
+.skills-card {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.85em 1.1em;
+  margin: 0.75em 0 1.2em;
+}
+
+.skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4em 0.7em;
+  padding: 0.35em 0;
+  font-size: 0.9em;
+  border-bottom: 1px solid #eceff3;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  &:first-child {
+    padding-top: 0;
+  }
+}
+
+.skills-label {
+  min-width: 11.5em;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.skills-value {
+  color: #374151;
+  flex: 1 1 14em;
+}
+
+/* ==========================================================================
+   BIBTEX EXPANDABLE BOX
+   ========================================================================== */
+
+button.pub-btn {
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1.4;
+}
+
+.bib-box {
+  margin-top: 0.55em;
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  padding: 0.65em 0.85em;
+  font-size: 0.8em;
+}
+
+.bib-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5em;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.bib-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.14em 0.55em;
+  font-size: 0.92em;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: $info-color;
+    color: $info-color;
+    background: #fef2f2;
+  }
+}
+
+.bib-pre {
+  margin: 0.38em 0 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  font-family: $monospace;
+  font-size: 0.92em;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #1f2937;
 }

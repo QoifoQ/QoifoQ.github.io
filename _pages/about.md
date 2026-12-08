@@ -30,27 +30,48 @@ I aim to develop statistical methods that have *reliable theoretical support, go
 ## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 
 <ul class="news-list">
+  <li><span class="news-badge">2026</span> Our paper <a href="{{ base_path }}/_pages/paper/GAHMN_AAAI26.pdf"><strong>GAHMN: A Generative Approach for High-Dimensional Mediation Analysis</strong></a> was accepted for an <strong>Oral</strong> presentation at <em>AAAI-26</em> (<a href="https://doi.org/10.1609/aaai.v40i33.40052">Journal</a>).</li>
   <li><span class="news-badge">Sep 2024</span> My research paper <a href="https://doi.org/10.1093/jrsssb/qkae025"><strong>On the instrumental variable estimation with many weak and invalid instruments</strong></a> was published in <em>JRSSB</em>.</li>
   <li><span class="news-badge">Aug 2022</span> I was honored to receive the <strong>Research Achievement Award</strong> from the Department of Statistics at CUHK.</li>
 </ul>
 
-## <i class="fas fa-address-card section-icon" aria-hidden="true"></i> Contact Info
-
-<div class="contact-card">
-  <div class="contact-row">
-    <i class="fas fa-envelope contact-icon" aria-hidden="true"></i>
-    <div><strong>Email:</strong> <a href="mailto:YiqiLIN@link.cuhk.edu.hk">YiqiLIN@link.cuhk.edu.hk</a></div>
+<div class="home-bottom-grid">
+  <div>
+    <h2><i class="fas fa-address-card section-icon" aria-hidden="true"></i> Contact Info</h2>
+    <div class="contact-card">
+      <div class="contact-row">
+        <i class="fas fa-envelope contact-icon" aria-hidden="true"></i>
+        <div><strong>Email:</strong> <a href="mailto:YiqiLIN@link.cuhk.edu.hk">YiqiLIN@link.cuhk.edu.hk</a></div>
+      </div>
+      <div class="contact-row">
+        <i class="fas fa-building contact-icon" aria-hidden="true"></i>
+        <div><strong>Office:</strong> 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong</div>
+      </div>
+    </div>
   </div>
-  <div class="contact-row">
-    <i class="fas fa-building contact-icon" aria-hidden="true"></i>
-    <div><strong>Office:</strong> 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong</div>
+  <div>
+    <h2><i class="fas fa-globe section-icon" aria-hidden="true"></i> Visitors</h2>
+    <div class="visitor-map-card">
+      <div class="visitor-map-inner">
+        <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=e5e7eb&w=a&t=n&d=dMMiS-auPux7nsJBv0s0ldBaWXyKqa0zKJGovw_BTqE&co=ffffff&cmo=a51417&cmn=a51417&ct=333333"></script>
+      </div>
+    </div>
   </div>
 </div>
 
-## <i class="fas fa-globe section-icon" aria-hidden="true"></i> Visitors
-
-<div class="visitor-map-card">
-  <div class="visitor-map-inner">
-    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=e5e7eb&w=a&t=n&d=dMMiS-auPux7nsJBv0s0ldBaWXyKqa0zKJGovw_BTqE&co=ffffff&cmo=a51417&cmn=a51417&ct=333333"></script>
-  </div>
-</div>
+<script>
+  (function () {
+    var tries = 0;
+    var timer = setInterval(function () {
+      var el = document.getElementById("mapmyvisitors-widget");
+      if (el) {
+        if (!el.getAttribute("aria-label")) {
+          el.setAttribute("aria-label", "Visitor location map on MapMyVisitors");
+        }
+        clearInterval(timer);
+      } else if (++tries > 20) {
+        clearInterval(timer);
+      }
+    }, 250);
+  })();
+</script>
