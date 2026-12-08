@@ -15,42 +15,98 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %}
 
-<sup>\*</sup> Equal authorship statement
+<p class="small"><sup>*</sup> Equal authorship statement</p>
 
-## Ongoing Project
-- - -
+## <i class="fas fa-flask section-icon" aria-hidden="true"></i> Ongoing Project
 
-* Factor-based debiased Lasso: high-dimensional inference under dense precision matrix.
+- Factor-based debiased Lasso: high-dimensional inference under dense precision matrix.
 
-## Preprint 
-- - -
-* On the estimation of endogenous treatment effects without classical (linearly) valid instruments.
-* Causal mediation analysis with multiple mediators and censored outcomes by GAN approach.
+## <i class="fas fa-file-alt section-icon" aria-hidden="true"></i> Preprint
 
+- On the estimation of endogenous treatment effects without classical (linearly) valid instruments.
+- Causal mediation analysis with multiple mediators and censored outcomes by GAN approach.
 
-## Publications
-- - -
-* GAHMN: A Generative Approach for High-Dimensional Mediation Analysis. <u>The 40th Annual AAAI Conference on Artificial Intelligence (AAAI-26 Oral)</u>, 2026, Jiaming Zhang, **Yiqi Lin**, Rou Zhang, Xinyuan Song, Hanwen Ning.
+## <i class="fas fa-book-open section-icon" aria-hidden="true"></i> Publications
 
-* On the instrumental variable estimation with many weak and invalid instruments. <u>Journal of the Royal Statistical Society: Series B</u>, 2024, **Yiqi Lin**, Frank Windmeijer, Xinyuan Song, Qingliang Fan. [[pdf]({{ base_path }}/_pages/paper/WIT_JRSSB.pdf) + [slide]({{ base_path }}/_pages/talk/WIT_Slide.pdf) + [code](https://github.com/QoifoQ/WIT) + [html](https://doi.org/10.1093/jrsssb/qkae025)]
+<ul class="pub-list">
+  <li class="pub-item">
+    <div class="pub-title">GAHMN: A Generative Approach for High-Dimensional Mediation Analysis <span class="venue-badge">AAAI-26 Oral</span></div>
+    <div class="pub-authors">Jiaming Zhang, <strong>Yiqi Lin</strong>, Rou Zhang, Xinyuan Song, Hanwen Ning</div>
+    <div class="pub-venue"><em>The 40th Annual AAAI Conference on Artificial Intelligence</em>, 2026.</div>
+  </li>
 
-* Bayesian order selection in heterogeneous hidden Markov models. <u>Journal of Computational and Graphical Statistics</u>, 2023, Yudan Zou, **Yiqi Lin**, Xinyuan Song. [[pdf]({{ base_path }}/_pages/paper/BHMM.pdf) + [slide]({{ base_path }}/_pages/paper/Bayes-HMM.pdf) + [html](https://www.tandfonline.com/doi/full/10.1080/10618600.2023.2231055)]
+  <li class="pub-item">
+    <div class="pub-title">On the instrumental variable estimation with many weak and invalid instruments <span class="venue-badge">JRSSB</span></div>
+    <div class="pub-authors"><strong>Yiqi Lin</strong>, Frank Windmeijer, Xinyuan Song, Qingliang Fan</div>
+    <div class="pub-venue"><em>Journal of the Royal Statistical Society: Series B</em>, 2024.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/WIT_JRSSB.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="{{ base_path }}/_pages/talk/WIT_Slide.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+      <a class="pub-btn" href="https://github.com/QoifoQ/WIT"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+      <a class="pub-btn" href="https://doi.org/10.1093/jrsssb/qkae025"><i class="fas fa-external-link-alt" aria-hidden="true"></i> DOI</a>
+    </div>
+  </li>
 
-* Generative adversarial mediation network: A novel generative learning approach to causal mediation analysis. <u>Knowledge-Based Systems</u>, 2023, Jiaming Zhang, **Yiqi Lin**, Xinyuan Song, Hanwen Ning. [[pdf]({{ base_path }}/_pages/paper/GAMn.pdf) + [html](https://www.sciencedirect.com/science/article/pii/S0950705123008675)]
+  <li class="pub-item">
+    <div class="pub-title">Bayesian order selection in heterogeneous hidden Markov models</div>
+    <div class="pub-authors">Yudan Zou, <strong>Yiqi Lin</strong>, Xinyuan Song</div>
+    <div class="pub-venue"><em>Journal of Computational and Graphical Statistics</em>, 2023.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/BHMM.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/Bayes-HMM.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+      <a class="pub-btn" href="https://www.tandfonline.com/doi/full/10.1080/10618600.2023.2231055"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
+    </div>
+  </li>
 
-* Order selection for regression-based hidden Markov model. <u>Journal of Multivariate Analysis</u>, 2022, **Yiqi Lin**, Xinyuan Song. [[pdf]({{ base_path }}/_pages/paper/JMVA.pdf) + [slide]({{ base_path }}/_pages/talk/JMVA-slide.pdf) + [html](https://www.sciencedirect.com/science/article/pii/S0047259X22000707)]
+  <li class="pub-item">
+    <div class="pub-title">Generative adversarial mediation network: A novel generative learning approach to causal mediation analysis</div>
+    <div class="pub-authors">Jiaming Zhang, <strong>Yiqi Lin</strong>, Xinyuan Song, Hanwen Ning</div>
+    <div class="pub-venue"><em>Knowledge-Based Systems</em>, 2023.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/GAMn.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0950705123008675"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
+    </div>
+  </li>
 
-* A remark about a learning risk lower bound. <u>Communications in Statistics - Theory and Methods</u>, 2022, Man Fung Leung, **Yiqi Lin**, Nicolas Wicker. [[pdf]({{ base_path }}/_pages/paper/RiskLowerBound.pdf) + [html](https://www.tandfonline.com/eprint/JKS2KEBYTWTRPIVIXHHJ/full?target=10.1080/03610926.2022.2076114)]
+  <li class="pub-item">
+    <div class="pub-title">Order selection for regression-based hidden Markov model</div>
+    <div class="pub-authors"><strong>Yiqi Lin</strong>, Xinyuan Song</div>
+    <div class="pub-venue"><em>Journal of Multivariate Analysis</em>, 2022.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/JMVA.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="{{ base_path }}/_pages/talk/JMVA-slide.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+      <a class="pub-btn" href="https://www.sciencedirect.com/science/article/pii/S0047259X22000707"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
+    </div>
+  </li>
 
-* Fast QLB algorithm and hypothesis tests in logistic model for ophthalmologic bilateral correlated data. <u>Journal of Biopharmaceutical Statistics</u>, 2020, **Yiqi Lin\***, Yushun Zhang\*, Guoliang Tian, Changxin Ma. [[pdf]({{ base_path }}/_pages/paper/JBS.pdf) + [slide]({{ base_path }}/_pages/talk/JBS_myslide.pdf) + [html](https://www.tandfonline.com/eprint/CXPFQYYVHIJP8MVUCHZW/full?target=10.1080/10543406.2020.1814794)]
+  <li class="pub-item">
+    <div class="pub-title">A remark about a learning risk lower bound</div>
+    <div class="pub-authors">Man Fung Leung, <strong>Yiqi Lin</strong>, Nicolas Wicker</div>
+    <div class="pub-venue"><em>Communications in Statistics - Theory and Methods</em>, 2022.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/RiskLowerBound.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="https://www.tandfonline.com/eprint/JKS2KEBYTWTRPIVIXHHJ/full?target=10.1080/03610926.2022.2076114"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
+    </div>
+  </li>
 
-## Invited Presentations
-- - -
-- 2023 International Chinese Statistical Association (ICSA) China Conference, Chengdu, China.
-- 2022–2023 Science Faculty Postgraduate Research Day, CUHK, Hong Kong.
-- 5th International Conference on Econometrics and Statistics (EcoSta 2022), Kyoto, Japan.
-- 4th International Conference on Econometrics and Statistics (EcoSta 2021), Hong Kong.
-- 13th International Conference on Computational and Financial Econometrics (CFE 2019), London, U.K.
+  <li class="pub-item">
+    <div class="pub-title">Fast QLB algorithm and hypothesis tests in logistic model for ophthalmologic bilateral correlated data</div>
+    <div class="pub-authors"><strong>Yiqi Lin<sup>*</sup></strong>, Yushun Zhang<sup>*</sup>, Guoliang Tian, Changxin Ma</div>
+    <div class="pub-venue"><em>Journal of Biopharmaceutical Statistics</em>, 2020.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="{{ base_path }}/_pages/paper/JBS.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+      <a class="pub-btn" href="{{ base_path }}/_pages/talk/JBS_myslide.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
+      <a class="pub-btn" href="https://www.tandfonline.com/eprint/CXPFQYYVHIJP8MVUCHZW/full?target=10.1080/10543406.2020.1814794"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
+    </div>
+  </li>
+</ul>
 
+## <i class="fas fa-microphone section-icon" aria-hidden="true"></i> Invited Presentations
 
-
+<ul class="news-list">
+  <li><span class="news-badge">2023</span> International Chinese Statistical Association (ICSA) China Conference, Chengdu, China.</li>
+  <li><span class="news-badge">2022–2023</span> Science Faculty Postgraduate Research Day, CUHK, Hong Kong.</li>
+  <li><span class="news-badge">2022</span> 5th International Conference on Econometrics and Statistics (EcoSta 2022), Kyoto, Japan.</li>
+  <li><span class="news-badge">2021</span> 4th International Conference on Econometrics and Statistics (EcoSta 2021), Hong Kong.</li>
+  <li><span class="news-badge">2019</span> 13th International Conference on Computational and Financial Econometrics (CFE 2019), London, U.K.</li>
+</ul>

@@ -38,3 +38,270 @@
 .container:hover .overlay {
   opacity: 0.25;
 }
+
+/* ==========================================================================
+   HOMEPAGE VISUAL & ICON POLISH
+   ========================================================================== */
+
+.page__content {
+  color: #2c3338;
+  line-height: 1.72;
+
+  h1, h2 {
+    color: #1f2937;
+    margin-top: 1.6em;
+  }
+
+  h1:first-child,
+  h2:first-child {
+    margin-top: 0;
+  }
+}
+
+.author__avatar img {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.author__urls a {
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $info-color;
+  }
+}
+
+.section-icon {
+  color: $info-color;
+  margin-right: 0.42em;
+  font-size: 0.88em;
+  width: 1.15em;
+  text-align: center;
+}
+
+.inline-icon {
+  color: $info-color;
+  margin-right: 0.4em;
+  width: 1.1em;
+  text-align: center;
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.65em 0 0.9em;
+}
+
+.interest-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42em;
+  padding: 0.3em 0.85em;
+  background: #f8f9fb;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  font-size: 0.86em;
+  font-weight: 500;
+  color: #2d3748;
+
+  i {
+    color: $info-color;
+    font-size: 0.9em;
+  }
+}
+
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.6em 0 1.2em;
+
+  li {
+    margin-bottom: 0.65em;
+    line-height: 1.6;
+  }
+}
+
+.news-badge {
+  display: inline-block;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.1em 0.5em;
+  font-size: 0.78em;
+  font-weight: 600;
+  margin-right: 0.45em;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.date-pill {
+  display: inline-block;
+  background: #f3f4f6;
+  color: #4b5563;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.08em 0.48em;
+  font-size: 0.8em;
+  font-weight: 500;
+  margin-left: 0.35em;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.contact-card,
+.teaching-note {
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-left: 3px solid $info-color;
+  border-radius: 6px;
+  padding: 0.85em 1.15em;
+  margin: 0.8em 0 1.2em;
+}
+
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65em;
+  margin: 0.38em 0;
+  font-size: 0.96em;
+  word-break: break-word;
+
+  .contact-icon {
+    color: $info-color;
+    margin-top: 0.32em;
+    width: 1.1em;
+    text-align: center;
+    flex-shrink: 0;
+  }
+}
+
+.teaching-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65em;
+  font-size: 0.94em;
+  color: #374151;
+
+  .contact-icon {
+    color: $info-color;
+    margin-top: 0.28em;
+    flex-shrink: 0;
+  }
+}
+
+.skill-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  vertical-align: middle;
+}
+
+.skill-tag {
+  display: inline-block;
+  background: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.08em 0.55em;
+  font-size: 0.84em;
+  font-weight: 500;
+}
+
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.4em 0 1.4em;
+}
+
+.pub-item {
+  padding: 0.78em 0;
+  border-bottom: 1px solid #eef0f3;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.pub-title {
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.45;
+}
+
+.pub-authors {
+  color: #4b5563;
+  font-size: 0.93em;
+  margin: 0.2em 0;
+}
+
+.pub-venue {
+  color: #374151;
+  font-size: 0.93em;
+}
+
+.venue-badge {
+  display: inline-block;
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+  border-radius: 4px;
+  padding: 0.06em 0.48em;
+  font-size: 0.76em;
+  font-weight: 600;
+  margin-left: 0.4em;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42em;
+  margin-top: 0.45em;
+}
+
+.pub-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34em;
+  padding: 0.16em 0.62em;
+  font-size: 0.8em;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  color: #374151 !important;
+  text-decoration: none !important;
+  background: #fff;
+  transition: all 0.15s ease;
+
+  i {
+    font-size: 0.9em;
+    color: #6b7280;
+    transition: color 0.15s ease;
+  }
+
+  &:hover {
+    border-color: $info-color;
+    color: $info-color !important;
+    background: #fef2f2;
+    text-decoration: none !important;
+
+    i {
+      color: $info-color;
+    }
+  }
+}
+
+.course-code {
+  display: inline-block;
+  font-family: $monospace;
+  font-size: 0.82em;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.06em 0.45em;
+  margin-right: 0.35em;
+}

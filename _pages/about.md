@@ -10,42 +10,39 @@ redirect_from:
 
 {% include base_path %}
 
-# About me
+# <i class="fas fa-user section-icon" aria-hidden="true"></i> About me
 
 My name is Yiqi Lin (林亦麒), and I obtained my Ph.D. in [Statistics](https://www.sta.cuhk.edu.hk/default.aspx) at [The Chinese University of Hong Kong](https://www.cuhk.edu.hk). My doctoral research was supervised by [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) in the Department of Statistics, and co-supervised by [Prof. Qingliang Fan](https://www.econ.cuhk.edu.hk/econ/en-gb/people/faculty?view=faculty&id=qlfan) in the Department of Economics. Previously, I was a Doctoral Visiting Researcher at the [Department of Statistics](https://www.stats.ox.ac.uk/), [University of Oxford](https://www.ox.ac.uk/), where I collaborated with the renowned economist and statistician [Prof. Frank Windmeijer](https://www.stats.ox.ac.uk/people/frank-windmeijer/) on causal inference using instrumental variables.
 
 Currently, I am a Quantitative Researcher at Qube Research & Technologies (QRT) in Hong Kong, focusing on systematic quantitative strategies across multiple asset classes and trading horizons from intraday to mid/low frequency.
 
-My main research interests encompass High-Dimensional Statistics, Causal Inference, Machine Learning, and Bayesian Statistics. I aim to develop statistical methods that have *reliable theoretical support, good empirical performance, and efficient practical algorithms* for real-world problems.
+## <i class="fas fa-compass section-icon" aria-hidden="true"></i> Research Interests
 
-<!--Prior to joining CUHK, I obtained my bachelor's degree in Statistics from the [Department of Mathematics](https://math.sustech.edu.cn/) at the [Southern University of Science and Technology]([http://www.hdu.edu.cn/](https://sustech.edu.cn/index.html)) in 2019.-->
+<div class="interest-tags">
+  <span class="interest-tag"><i class="fas fa-layer-group" aria-hidden="true"></i> High-Dimensional Statistics</span>
+  <span class="interest-tag"><i class="fas fa-project-diagram" aria-hidden="true"></i> Causal Inference</span>
+  <span class="interest-tag"><i class="fas fa-brain" aria-hidden="true"></i> Machine Learning</span>
+  <span class="interest-tag"><i class="fas fa-chart-line" aria-hidden="true"></i> Bayesian Statistics</span>
+</div>
 
+I aim to develop statistical methods that have *reliable theoretical support, good empirical performance, and efficient practical algorithms* for real-world problems.
 
-<!--# My thesis defense slides-->
+## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 
-<!--Here is the thesis defense slides covering main researches in my Ph.D. study. [[slide]({{ base_path }}/_pages/talk/Thesis_Slides.pdf)]-->
+<ul class="news-list">
+  <li><span class="news-badge">Sep 2024</span> My research paper <a href="https://doi.org/10.1093/jrsssb/qkae025"><strong>On the instrumental variable estimation with many weak and invalid instruments</strong></a> was published in <em>JRSSB</em>.</li>
+  <li><span class="news-badge">Aug 2022</span> I was honored to receive the <strong>Research Achievement Award</strong> from the Department of Statistics at CUHK.</li>
+</ul>
 
-## News 
-* [Sep 2024] My research paper [**On the instrumental variable estimation with many weak and invalid instruments**](https://doi.org/10.1093/jrsssb/qkae025) was published in JRSSB.
-* [Aug 2022] I was honored to receive the **Research Achievement Award** from the Department of Statistics at CUHK.
+## <i class="fas fa-address-card section-icon" aria-hidden="true"></i> Contact Info
 
-<!--## Research Interests:-->
-<!-- 🎯 <span style="font-size:1.2em;"> Optimization </span>  | 🔍 <span style="font-size:1.2em;"> Inference </span> | -->
-
-
-<!-- | ⛳ Methodology | 📘 Learning Theory |  💻 Software | 🕸️ Deep Learning | 🎖️ Ranking
-| 🔓 Explainable AI | 🆙 RecSystems | 🧬 Biostatistics | 🎯 Optimization | -->
-
-<!--| ⛳ Methodology |  💻 Software | -->
-
-
-## Contact Info
-
-- 📧 **Email**: [YiqiLIN@link.cuhk.edu.hk](mailto:YiqiLIN@link.cuhk.edu.hk)
-- 🏢 **Office**: 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong
-
-
-
-
-
-
+<div class="contact-card">
+  <div class="contact-row">
+    <i class="fas fa-envelope contact-icon" aria-hidden="true"></i>
+    <div><strong>Email:</strong> <a href="mailto:YiqiLIN@link.cuhk.edu.hk">YiqiLIN@link.cuhk.edu.hk</a></div>
+  </div>
+  <div class="contact-row">
+    <i class="fas fa-building contact-icon" aria-hidden="true"></i>
+    <div><strong>Office:</strong> 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong</div>
+  </div>
+</div>

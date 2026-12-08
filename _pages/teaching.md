@@ -3,13 +3,18 @@ permalink: /teaching/
 title: "Teaching"
 ---
 
-Note: Tutors were responsible for leading tutorial sessions, grading assignments, and holding Q&A sessions.
+<div class="teaching-note">
+  <i class="fas fa-chalkboard-teacher contact-icon" aria-hidden="true"></i>
+  <div><strong>Note:</strong> Tutors were responsible for leading tutorial sessions, grading assignments, and holding Q&amp;A sessions.</div>
+</div>
 
-## The Chinese University of Hong Kong
-- Tutor for STAT 1012: Statistics for Life Science (Fall 2019 - Spring 2022)
-- Tutor for STAT 5101: Foundation of Data Science (MSc Course, Fall 2021)
-- Tutor for STAT 6108: Official Statistics and Structural Equation Modelling (MSc Course, Spring 2023; Structural Equation Modeling part)
+## <i class="fas fa-university section-icon" aria-hidden="true"></i> The Chinese University of Hong Kong
 
-## Southern University of Science and Technology
-- Tutor for MAT305: Linear Model
-- Tutor for MAT204: Mathematical Statistics
+- <span class="course-code">STAT 1012</span> Tutor for <strong>Statistics for Life Science</strong> <span class="date-pill">Fall 2019 – Spring 2022</span>
+- <span class="course-code">STAT 5101</span> Tutor for <strong>Foundation of Data Science</strong> (MSc Course) <span class="date-pill">Fall 2021</span>
+- <span class="course-code">STAT 6108</span> Tutor for <strong>Official Statistics and Structural Equation Modelling</strong> (MSc Course; Structural Equation Modeling part) <span class="date-pill">Spring 2023</span>
+
+## <i class="fas fa-university section-icon" aria-hidden="true"></i> Southern University of Science and Technology
+
+- <span class="course-code">MAT305</span> Tutor for <strong>Linear Model</strong>
+- <span class="course-code">MAT204</span> Tutor for <strong>Mathematical Statistics</strong>
