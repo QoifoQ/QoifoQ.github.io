@@ -17,7 +17,7 @@ redirect_from:
     <span class="date-pill">Jul 2023 – Present</span>
   </div>
   <div class="bio-org"><a href="https://www.qube-rt.com/">Qube Research &amp; Technologies (QRT)</a> · Hong Kong</div>
-  <div class="bio-meta">Systematic quantitative strategy research and development across multiple asset classes, including large-scale cross-sectional data analysis, feature engineering, signal construction, backtesting, live performance monitoring and attribution, and mentoring junior team members and interns.</div>
+  <div class="bio-meta">Systematic quantitative strategy research and development across multiple asset classes (primarily Global Equities, CTAs, and ETFs), spanning alpha generation and portfolio construction, including large-scale data analysis, feature engineering, signal construction, backtesting, live performance monitoring and attribution, and mentoring junior team members and interns.</div>
 </div>
 
 ## <i class="fas fa-graduation-cap section-icon" aria-hidden="true"></i> Education
