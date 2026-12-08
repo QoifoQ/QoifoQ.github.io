@@ -32,7 +32,10 @@ author_profile: true
   <li class="pub-item">
     <div class="pub-title">GAHMN: A Generative Approach for High-Dimensional Mediation Analysis <span class="venue-badge">AAAI-26 Oral</span></div>
     <div class="pub-authors">Jiaming Zhang, <strong>Yiqi Lin</strong>, Rou Zhang, Xinyuan Song, Hanwen Ning</div>
-    <div class="pub-venue"><em>The 40th Annual AAAI Conference on Artificial Intelligence</em>, 2026.</div>
+    <div class="pub-venue"><em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 2026, 40(33): 28247–28255.</div>
+    <div class="pub-links">
+      <a class="pub-btn" href="https://doi.org/10.1609/aaai.v40i33.40052"><i class="fas fa-external-link-alt" aria-hidden="true"></i> DOI</a>
+    </div>
   </li>
 
   <li class="pub-item">
