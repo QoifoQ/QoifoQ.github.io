@@ -46,3 +46,11 @@ I aim to develop statistical methods that have *reliable theoretical support, go
     <div><strong>Office:</strong> 25th Floor, Central Tower, 28 Queen's Road Central, Hong Kong</div>
   </div>
 </div>
+
+## <i class="fas fa-globe section-icon" aria-hidden="true"></i> Visitors
+
+<div class="visitor-map-card">
+  <div class="visitor-map-inner">
+    <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=e5e7eb&w=a&t=n&d=dMMiS-auPux7nsJBv0s0ldBaWXyKqa0zKJGovw_BTqE&co=ffffff&cmo=a51417&cmn=a51417&ct=333333"></script>
+  </div>
+</div>
