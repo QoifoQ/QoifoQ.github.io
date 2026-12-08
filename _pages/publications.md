@@ -29,7 +29,7 @@ author_profile: true
       <a class="pub-btn" href="{{ base_path }}/_pages/paper/WIT_JRSSB.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
       <a class="pub-btn" href="{{ base_path }}/_pages/talk/WIT_Slide.pdf"><i class="fas fa-desktop" aria-hidden="true"></i> Slides</a>
       <a class="pub-btn" href="https://github.com/QoifoQ/WIT"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
-      <a class="pub-btn" href="https://doi.org/10.1093/jrsssb/qkae025"><i class="fas fa-external-link-alt" aria-hidden="true"></i> DOI</a>
+      <a class="pub-btn" href="https://doi.org/10.1093/jrsssb/qkae025"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
     </div>
   </li>
 
@@ -39,7 +39,7 @@ author_profile: true
     <div class="pub-venue"><em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 2026, 40(33): 28247–28255.</div>
     <div class="pub-links">
       <a class="pub-btn" href="{{ base_path }}/_pages/paper/GAHMN_AAAI26.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
-      <a class="pub-btn" href="https://doi.org/10.1609/aaai.v40i33.40052"><i class="fas fa-external-link-alt" aria-hidden="true"></i> DOI</a>
+      <a class="pub-btn" href="https://doi.org/10.1609/aaai.v40i33.40052"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Journal</a>
     </div>
   </li>
 
