@@ -36,7 +36,7 @@ redirect_from:
   - Scholarship Award for Excellence (Dept. of Mathematics) <span class="date-pill">2018</span>
   - Second Prize Scholarship <span class="date-pill">2016</span>
 
-## <i class="fas fa-tools section-icon" aria-hidden="true"></i> Skills & Certifications
+## <i class="fas fa-cogs section-icon" aria-hidden="true"></i> Skills & Certifications
 
 - <i class="fas fa-code inline-icon" aria-hidden="true"></i><strong>Programming &amp; Tools:</strong> <span class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">R</span><span class="skill-tag">MATLAB</span><span class="skill-tag">LaTeX</span></span>
 - <i class="fas fa-certificate inline-icon" aria-hidden="true"></i><strong>Certifications:</strong> Chartered Financial Analyst (CFA) Level I Exam Passed <span class="date-pill">Feb 2021</span>
