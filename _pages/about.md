@@ -27,7 +27,7 @@ Prior to joining QRT, I earned my Ph.D. in [Statistics](https://www.sta.cuhk.edu
   <span class="interest-tag"><i class="fas fa-chart-line" aria-hidden="true"></i> Bayesian Statistics</span>
 </div>
 
-Broadly, I aim to develop principled statistical and machine learning methods—grounded in *reliable theoretical guarantees, strong empirical performance, and efficient practical algorithms*—and to understand and build diverse predictive models for multi-asset-class return prediction in real-world financial markets.
+Broadly, I aim to develop principled statistical and machine learning methods grounded in *reliable theoretical guarantees, strong empirical performance, and efficient practical algorithms*; I also focus on understanding and building diverse predictive models for multi-asset return prediction in real-world financial markets.
 
 ## <i class="fas fa-bullhorn section-icon" aria-hidden="true"></i> News
 
